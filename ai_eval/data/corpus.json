@@ -1,0 +1,42 @@
+[
+  {
+    "id": "enrollment",
+    "text": "Enrollment opens on January 10.\nThe enrollment deposit is 250 rupees.\nThe enrollment form is submitted through the student portal.\nThe enrollment deadline is February 15.\nThe registrar approves late enrollment."
+  },
+  {
+    "id": "library",
+    "text": "The library opens at 8 AM on weekdays.\nStudents may borrow five library books.\nThe library loan period is 21 days.\nThe library late fee is 2 rupees per day.\nLibrary books can be renewed online once."
+  },
+  {
+    "id": "exams",
+    "text": "Exam schedules are published two weeks before exams.\nStudents must present a campus ID for exams.\nThe final exam lasts 120 minutes.\nThe course coordinator approves makeup exams.\nExam results are released within ten working days."
+  },
+  {
+    "id": "labs",
+    "text": "Computer labs close at 9 PM.\nScience labs require safety goggles.\nComputer lab seats are reserved through the booking portal.\nThe lab supervisor records damaged equipment.\nEach lab booking lasts at most 90 minutes."
+  },
+  {
+    "id": "housing",
+    "text": "Housing check-in starts on August 20.\nThe housing deposit is 3000 rupees.\nHousing quiet hours begin at 10 PM.\nHousing maintenance requests go to the residence desk.\nThe residence manager issues replacement housing keys."
+  },
+  {
+    "id": "transport",
+    "text": "The campus shuttle starts at 7 AM.\nThe campus shuttle stops at the north gate.\nA monthly shuttle pass costs 500 rupees.\nThe transport office handles shuttle complaints.\nThe weekend shuttle runs from 9 AM to 4 PM."
+  },
+  {
+    "id": "fees",
+    "text": "Tuition fees are due on March 5.\nTuition fees are paid through the finance portal.\nThe transcript fee is 100 rupees.\nThe finance officer reviews fee refund requests.\nFee receipts are available after payment clears."
+  },
+  {
+    "id": "careers",
+    "text": "The career fair takes place on September 12.\nA career appointment lasts 30 minutes.\nInternship listings are posted on the careers portal.\nCareer advisers review student resumes.\nInternship applications close on April 30."
+  },
+  {
+    "id": "clubs",
+    "text": "A new club must have ten members.\nThe student council approves new clubs.\nClub budgets are submitted by June 1.\nClubs book meeting rooms through student services.\nClubs submit activity reports once per semester."
+  },
+  {
+    "id": "health",
+    "text": "The campus clinic opens at 9 AM.\nClinic appointments are booked at the reception desk.\nThe campus clinic is in the east building.\nThe clinic administrator manages clinic records.\nThe campus clinic closes at 5 PM on weekdays."
+  }
+]
