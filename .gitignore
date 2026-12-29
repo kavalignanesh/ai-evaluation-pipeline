@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+.pytest_cache/
+.coverage
+.env
+.streamlit/secrets.toml
+reports/*
+!reports/.gitkeep
+build/
+dist/
