@@ -1,0 +1,50 @@
+{"id":"enrollment-1","question":"When does enrollment open?","expected_answer":"Enrollment opens on January 10.","source_id":"enrollment"}
+{"id":"enrollment-2","question":"How much is the enrollment deposit?","expected_answer":"The enrollment deposit is 250 rupees.","source_id":"enrollment"}
+{"id":"enrollment-3","question":"Which form is needed for enrollment?","expected_answer":"The enrollment form is submitted through the student portal.","source_id":"enrollment"}
+{"id":"enrollment-4","question":"When is the enrollment deadline?","expected_answer":"The enrollment deadline is February 15.","source_id":"enrollment"}
+{"id":"enrollment-5","question":"Who approves late enrollment?","expected_answer":"The registrar approves late enrollment.","source_id":"enrollment"}
+{"id":"library-1","question":"When does the library open?","expected_answer":"The library opens at 8 AM on weekdays.","source_id":"library"}
+{"id":"library-2","question":"How many books can a student borrow?","expected_answer":"Students may borrow five library books.","source_id":"library"}
+{"id":"library-3","question":"How long is the library loan period?","expected_answer":"The library loan period is 21 days.","source_id":"library"}
+{"id":"library-4","question":"What is the library late fee?","expected_answer":"The library late fee is 2 rupees per day.","source_id":"library"}
+{"id":"library-5","question":"How do students renew library books?","expected_answer":"Library books can be renewed online once.","source_id":"library"}
+{"id":"exams-1","question":"When are exam schedules published?","expected_answer":"Exam schedules are published two weeks before exams.","source_id":"exams"}
+{"id":"exams-2","question":"What identification is required for exams?","expected_answer":"Students must present a campus ID for exams.","source_id":"exams"}
+{"id":"exams-3","question":"How long is the final exam?","expected_answer":"The final exam lasts 120 minutes.","source_id":"exams"}
+{"id":"exams-4","question":"Who approves a makeup exam?","expected_answer":"The course coordinator approves makeup exams.","source_id":"exams"}
+{"id":"exams-5","question":"When are exam results released?","expected_answer":"Exam results are released within ten working days.","source_id":"exams"}
+{"id":"labs-1","question":"When do computer labs close?","expected_answer":"Computer labs close at 9 PM.","source_id":"labs"}
+{"id":"labs-2","question":"What must students wear in science labs?","expected_answer":"Science labs require safety goggles.","source_id":"labs"}
+{"id":"labs-3","question":"How are computer lab seats reserved?","expected_answer":"Computer lab seats are reserved through the booking portal.","source_id":"labs"}
+{"id":"labs-4","question":"Who reports damaged lab equipment?","expected_answer":"The lab supervisor records damaged equipment.","source_id":"labs"}
+{"id":"labs-5","question":"What is the lab session limit?","expected_answer":"Each lab booking lasts at most 90 minutes.","source_id":"labs"}
+{"id":"housing-1","question":"When does housing check-in start?","expected_answer":"Housing check-in starts on August 20.","source_id":"housing"}
+{"id":"housing-2","question":"How much is the housing deposit?","expected_answer":"The housing deposit is 3000 rupees.","source_id":"housing"}
+{"id":"housing-3","question":"When are quiet hours in housing?","expected_answer":"Housing quiet hours begin at 10 PM.","source_id":"housing"}
+{"id":"housing-4","question":"Where are housing maintenance requests submitted?","expected_answer":"Housing maintenance requests go to the residence desk.","source_id":"housing"}
+{"id":"housing-5","question":"Who issues replacement housing keys?","expected_answer":"The residence manager issues replacement housing keys.","source_id":"housing"}
+{"id":"transport-1","question":"When does the campus shuttle start?","expected_answer":"The campus shuttle starts at 7 AM.","source_id":"transport"}
+{"id":"transport-2","question":"Where does the campus shuttle stop?","expected_answer":"The campus shuttle stops at the north gate.","source_id":"transport"}
+{"id":"transport-3","question":"How much is a monthly shuttle pass?","expected_answer":"A monthly shuttle pass costs 500 rupees.","source_id":"transport"}
+{"id":"transport-4","question":"Who handles shuttle complaints?","expected_answer":"The transport office handles shuttle complaints.","source_id":"transport"}
+{"id":"transport-5","question":"When does the weekend shuttle run?","expected_answer":"The weekend shuttle runs from 9 AM to 4 PM.","source_id":"transport"}
+{"id":"fees-1","question":"When are tuition fees due?","expected_answer":"Tuition fees are due on March 5.","source_id":"fees"}
+{"id":"fees-2","question":"How can tuition fees be paid?","expected_answer":"Tuition fees are paid through the finance portal.","source_id":"fees"}
+{"id":"fees-3","question":"What is the transcript fee?","expected_answer":"The transcript fee is 100 rupees.","source_id":"fees"}
+{"id":"fees-4","question":"Who reviews fee refund requests?","expected_answer":"The finance officer reviews fee refund requests.","source_id":"fees"}
+{"id":"fees-5","question":"When are fee receipts available?","expected_answer":"Fee receipts are available after payment clears.","source_id":"fees"}
+{"id":"careers-1","question":"When is the career fair?","expected_answer":"The career fair takes place on September 12.","source_id":"careers"}
+{"id":"careers-2","question":"How long is a career appointment?","expected_answer":"A career appointment lasts 30 minutes.","source_id":"careers"}
+{"id":"careers-3","question":"Where are internship listings posted?","expected_answer":"Internship listings are posted on the careers portal.","source_id":"careers"}
+{"id":"careers-4","question":"Who reviews student resumes?","expected_answer":"Career advisers review student resumes.","source_id":"careers"}
+{"id":"careers-5","question":"When do internship applications close?","expected_answer":"Internship applications close on April 30.","source_id":"careers"}
+{"id":"clubs-1","question":"How many members must a club have?","expected_answer":"A new club must have ten members.","source_id":"clubs"}
+{"id":"clubs-2","question":"Who approves new clubs?","expected_answer":"The student council approves new clubs.","source_id":"clubs"}
+{"id":"clubs-3","question":"When are club budgets submitted?","expected_answer":"Club budgets are submitted by June 1.","source_id":"clubs"}
+{"id":"clubs-4","question":"Where can clubs book meeting rooms?","expected_answer":"Clubs book meeting rooms through student services.","source_id":"clubs"}
+{"id":"clubs-5","question":"How often must clubs submit reports?","expected_answer":"Clubs submit activity reports once per semester.","source_id":"clubs"}
+{"id":"health-1","question":"When does the campus clinic open?","expected_answer":"The campus clinic opens at 9 AM.","source_id":"health"}
+{"id":"health-2","question":"How are clinic appointments booked?","expected_answer":"Clinic appointments are booked at the reception desk.","source_id":"health"}
+{"id":"health-3","question":"Where is the campus clinic located?","expected_answer":"The campus clinic is in the east building.","source_id":"health"}
+{"id":"health-4","question":"Who manages clinic records?","expected_answer":"The clinic administrator manages clinic records.","source_id":"health"}
+{"id":"health-5","question":"When does the campus clinic close?","expected_answer":"The campus clinic closes at 5 PM on weekdays.","source_id":"health"}
