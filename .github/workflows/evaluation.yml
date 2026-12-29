@@ -1,0 +1,22 @@
+name: Evaluation pipeline
+on: [push, pull_request]
+jobs:
+  evaluate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -m unittest discover -s tests -v
+      - run: python -m ai_eval.cli --compare --version v2 --min-pass-rate 0.85
+      - name: Verify the baseline fails the gate
+        run: |
+          if python -m ai_eval.cli --version v1 --min-pass-rate 0.85; then
+            echo "Expected the baseline to fail"
+            exit 1
+          fi
+      - uses: actions/upload-artifact@v4
+        with:
+          name: evaluation-reports
+          path: reports/
